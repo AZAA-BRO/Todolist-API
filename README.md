@@ -1,6 +1,7 @@
 # API service aka (Backend) of Todolist Website called Fusion
 
 - Backend for Fusion website: todolist tracker
+- Link: https://fusion-api-8v2o.onrender.com it will instantly redirect you to api/docs
 
 ## Features
 
